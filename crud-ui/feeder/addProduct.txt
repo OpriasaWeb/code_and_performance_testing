@@ -1,0 +1,3 @@
+productName,category,price,stock,description
+SamsungS25,Devices,38000,1550,Samsung S25 Silver Shadow
+SamsungS26,Devices,38111,1548,Samsung S26 Black Pearl

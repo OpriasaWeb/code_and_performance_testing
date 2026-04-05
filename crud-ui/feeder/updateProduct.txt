@@ -1,0 +1,3 @@
+productName,category,price,stock,description
+SamsungS25 Base,Electronics,38100,1549,Samsung S25 Base Silver Shadow
+SamsungS26 Base,Electronics,38141,1557,Samsung S26 Base Black Pearl
